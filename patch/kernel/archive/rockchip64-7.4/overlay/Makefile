@@ -46,6 +46,7 @@ dtbo-$(CONFIG_ARCH_ROCKCHIP) += \
 	rockchip-rk3328-nanopi-neo3-pwm-fan.dtbo \
 	rockchip-rk3328-opp-1.4ghz.dtbo \
 	rockchip-rk3328-opp-1.5ghz.dtbo \
+	rockchip-rk3328-rockpi-e-v121-rtl8211f.dtbo \
 	rockchip-rk3328-spi-spidev.dtbo \
 	rockchip-rk3328-uart1.dtbo \
 	rockchip-rk3399-dwc3-0-host.dtbo \
@@ -65,6 +66,7 @@ dtbo-$(CONFIG_ARCH_ROCKCHIP) += \
 	rockchip-rk3566-opp-2ghz.dtbo \
 	rockchip-rk3566-eltay-rm66-pdm.dtbo \
 	rockchip-rk3566-eltay-rm66-pocketterm35-touch-5d.dtbo \
+	rockchip-rk3566-eltay-rm66-usb-gadget.dtbo \
 	rockchip-rk3566-i2c3-m0.dtbo \
 	rockchip-rk3566-i2c4-m0.dtbo \
 	rockchip-rk3566-pwm7.dtbo \
